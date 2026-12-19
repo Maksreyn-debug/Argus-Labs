@@ -4,10 +4,6 @@
 
 Independent open-source cybersecurity research laboratory.
 
-
-\
-
-
 ## About
 
 Aletheia Labs is an independent cybersecurity initiative dedicated to developing transparent, accessible, and open-source security technologies.
@@ -38,17 +34,55 @@ We believe that cybersecurity should be accessible to everyone, and that transpa
 
 ## Project Ecosystem
 
-| Project               | Description                             | Status  |
-| --------------------- | --------------------------------------- | ------- |
-| Aletheia AV           | Open-source antivirus                   | Planned |
-| Aletheia Engine       | Malware detection engine                | Planned |
-| Aletheia Sandbox      | Isolated malware analysis environment   | Planned |
-| Aletheia Rescue       | Data recovery toolkit                   | Planned |
-| Aletheia Decrypt      | Collection of ransomware recovery tools | Planned |
-| Aletheia Intelligence | Open threat intelligence database       | Planned |
-| Aletheia Network      | Network threat detection                | Planned |
-| Aletheia Endpoint     | Endpoint security platform              | Planned |
-| Aletheia Console      | Centralized security management         | Planned |
+| Project | Description | Status |
+|---|---|---|
+| CBF Photo Rescue | Cryakl ransomware file recovery | Prototype |
+| Aletheia AV | Open-source antivirus | Planned |
+| Aletheia Engine | Malware detection engine | Planned |
+| Aletheia Sandbox | Isolated malware analysis environment | Planned |
+| Aletheia Rescue | Data recovery toolkit | Planned |
+| Aletheia Decrypt | Collection of ransomware recovery tools | Planned |
+| Aletheia Intelligence | Open threat intelligence database | Planned |
+| Aletheia Network | Network threat detection | Planned |
+| Aletheia Endpoint | Endpoint security platform | Planned |
+| Aletheia Console | Centralized security management | Planned |
+
+## Ransomware Research
+
+### CR-001 — Cryakl
+
+**Research status:** Ongoing
+
+**Malware family:** Cryakl / Trojan.Encoder.567
+
+**Investigated variant:** CL 1.2.0.0
+
+**File extension:** `.cbf`
+
+Cryakl is the first ransomware family investigated as part of the laboratory's research activities.
+
+The research focuses on encrypted file structure analysis, identification of recoverable data, and the development of specialized file recovery methods.
+
+### CBF Photo Rescue v1.0
+
+An experimental recovery tool designed to reconstruct JPEG images affected by Cryakl ransomware.
+
+Research and development areas:
+
+- CBF file structure analysis
+- JPEG signature identification
+- Image reconstruction
+- Recovery of partially damaged images
+- JPEG restart marker analysis
+- Automated image dimension detection
+- Batch file processing
+- Recovery quality assessment
+
+Initial prototype testing has demonstrated successful image recovery in specific cases.
+
+The tool does not claim universal Cryakl decryption capabilities. Recovery effectiveness depends on the ransomware variant, encryption method, and condition of the affected files.
+
+All published research must exclude confidential victim information and private files.
 
 ## Technology Stack
 
@@ -79,6 +113,9 @@ The proposed technology stack prioritizes open-source components. Third-party de
 
 ### Phase 1 — Foundation
 
+- [x] Conduct initial Cryakl ransomware research
+- [x] Develop CBF Photo Rescue v1.0 prototype
+- [ ] Publish anonymized Cryakl research documentation
 - [ ] Establish research infrastructure
 - [ ] Create an isolated malware analysis environment
 - [ ] Develop a SHA-256 file identification system
@@ -138,6 +175,8 @@ Aletheia Labs is licensed under the GNU General Public License v3.0 (GPL-3.0).
 ## Disclaimer
 
 This project is under early development. Its tools are experimental and should not be relied upon as the sole means of protection in production environments.
+
+Ransomware recovery tools do not guarantee successful recovery of every encrypted file.
 
 ## Aletheia Labs
 
